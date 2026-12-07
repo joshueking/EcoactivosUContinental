@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="theme-color" content="#12392a"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><meta name="theme-color" content="#12392a"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Barrios EcoActivos – MVP</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -511,4 +511,5 @@ if(view=='recic'){const st=S.pts.filter(p=>p.cat=='estacion');if(st.length)A.qrU
 if(view=='mapa')A.mmap();if(view=='admin'&&F_.auth&&F_.at=='pts')pickMap()
 if(view=='alerta')A.amap()}
 render();if(!S.user.welcomed)A.welcome();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))</script>
+</body></html>
